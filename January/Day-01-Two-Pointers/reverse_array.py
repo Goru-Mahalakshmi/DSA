@@ -1,5 +1,4 @@
-arr = [2, 4, 6, 8, 10]
-
+arr=list(int,map(input().split()))
 left = 0
 right = len(arr) - 1
 
